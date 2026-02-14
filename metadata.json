@@ -1,0 +1,8 @@
+{
+  "name": "Egg Chat",
+  "description": "A simple, fun real-time chat application for private conversations. Formerly Nexus Chat.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
